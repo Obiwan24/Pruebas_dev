@@ -1,0 +1,11 @@
+Programa cliente-servidor básico. 
+El servidor arranca en el puerto específico y almacena mediante un HashMap los usuarios
+que se van registrando con usuario y contraseña.
+Al arrancar un cliente se le solicita mediante un menú que inicie sesión, si ya se 
+ha registrado previamente, o que se registre como nuevo usuario. 
+Una vez registrado o iniciada la sesión se establece conexión con el servidor mediante
+un HiloCliente para mandar un texto y que el servidor devuelva al cliente
+cuantos carácteres tiene dicho texto.
+
+Programa creado como practicas de conexiones servidor-cliente y lógica de login a programas.
+Se aprovechará para hacer pruebas de ciberseguridad y encriptación.
